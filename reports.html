@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>البلاغات | مفقودات الجامعة</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="reports">
+  <header class="top"><strong class="brand">مفقودات الجامعة</strong><nav id="nav"></nav></header>
+  <main>
+    <h1>البلاغات</h1>
+
+    <form id="filters" class="filters">
+      <div class="field"><label for="q">بحث</label><input id="q" name="q" type="search" placeholder="اسم الغرض أو كلمة مفتاحية"></div>
+      <div class="field"><label for="type">النوع</label>
+        <select id="type" name="type"><option value="">الكل</option><option value="Lost">مفقود</option><option value="Found">موجود</option></select></div>
+      <div class="field"><label for="category">التصنيف</label><select id="category" name="category"></select></div>
+      <div class="field"><label for="status">الحالة</label>
+        <select id="status" name="status"><option value="">الكل</option><option value="Active">نشط</option><option value="Resolved">تم الحل</option></select></div>
+      <div class="row">
+        <button class="btn" type="submit">بحث</button>
+        <button class="btn ghost" type="button" id="clear">مسح الفلاتر</button>
+      </div>
+    </form>
+
+    <p id="msg" class="msg" role="alert" hidden></p>
+    <div id="results" class="table-wrap"></div>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لوحة المسؤول | مفقودات الجامعة</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="admin">
+  <header class="top"><strong class="brand">مفقودات الجامعة</strong><nav id="nav"></nav></header>
+  <main>
+    <h1>لوحة المسؤول</h1>
+
+    <section class="stats" id="stats" aria-label="الإحصائيات">
+      <div><b id="st-lost">–</b><span>إجمالي المفقودات</span></div>
+      <div><b id="st-found">–</b><span>إجمالي الموجودات</span></div>
+      <div><b id="st-active">–</b><span>نشطة</span></div>
+      <div><b id="st-resolved">–</b><span>تم حلها</span></div>
+    </section>
+
+    <form id="filters" class="filters">
+      <div class="field"><label for="q">كلمة مفتاحية</label><input id="q" name="q" type="search"></div>
+      <div class="field"><label for="type">النوع</label>
+        <select id="type" name="type"><option value="">الكل</option><option value="Lost">مفقود</option><option value="Found">موجود</option></select></div>
+      <div class="field"><label for="category">التصنيف</label><select id="category" name="category"></select></div>
+      <div class="field"><label for="status">الحالة</label>
+        <select id="status" name="status"><option value="">الكل</option><option value="Active">نشط</option><option value="Resolved">تم الحل</option><option value="Cancelled">ملغى</option></select></div>
+      <div class="field"><label for="date">التاريخ</label><input id="date" name="date" type="date"></div>
+      <div class="row">
+        <button class="btn" type="submit">بحث</button>
+        <button class="btn ghost" type="button" id="clear">مسح الفلاتر</button>
+      </div>
+    </form>
+
+    <p id="msg" class="msg" role="alert" hidden></p>
+    <div id="results" class="table-wrap"></div>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
